@@ -1,0 +1,7 @@
+{
+  "name": "Xiao Liu Ren - Ancient Oracle",
+  "description": "A modern digital interpretation of the traditional Chinese Xiao Liu Ren divination method, featuring a real-time conversational voice oracle powered by Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
